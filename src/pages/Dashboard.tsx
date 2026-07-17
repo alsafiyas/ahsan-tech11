@@ -164,7 +164,7 @@ export function Dashboard() {
 
       <div className="grid gap-4 lg:grid-cols-3">
         <div className="card p-5 lg:col-span-2">
-          <h3 className="mb-4 font-semibold">{t('dash.byModule')}</h3>
+          <h3 className="mb-4 font-semibold">{t('dash.topModules')}</h3>
           <div className="h-64">
             <ResponsiveContainer width="100%" height="100%">
               <BarChart data={moduleData}>
